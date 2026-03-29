@@ -1,0 +1,332 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : full_adder
+Version: W-2024.09-SP1
+Date   : Wed Jan 21 16:28:34 2026
+****************************************
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: A[3] (input port clocked by Clock)
+  Endpoint: reg1_reg[3]
+            (rising edge-triggered flip-flop clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  A[3] (in)                                0.00       0.50 f
+  reg1_reg[3]/D (DFF_X1)                   0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  reg1_reg[3]/CK (DFF_X1)                  0.00      49.70 r
+  library setup time                      -0.15      49.55
+  data required time                                 49.55
+  -----------------------------------------------------------
+  data required time                                 49.55
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                        49.04
+
+
+  Startpoint: A[2] (input port clocked by Clock)
+  Endpoint: reg1_reg[2]
+            (rising edge-triggered flip-flop clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  A[2] (in)                                0.00       0.50 f
+  reg1_reg[2]/D (DFF_X1)                   0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  reg1_reg[2]/CK (DFF_X1)                  0.00      49.70 r
+  library setup time                      -0.15      49.55
+  data required time                                 49.55
+  -----------------------------------------------------------
+  data required time                                 49.55
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                        49.04
+
+
+  Startpoint: A[1] (input port clocked by Clock)
+  Endpoint: reg1_reg[1]
+            (rising edge-triggered flip-flop clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  A[1] (in)                                0.00       0.50 f
+  reg1_reg[1]/D (DFF_X1)                   0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  reg1_reg[1]/CK (DFF_X1)                  0.00      49.70 r
+  library setup time                      -0.15      49.55
+  data required time                                 49.55
+  -----------------------------------------------------------
+  data required time                                 49.55
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                        49.04
+
+
+  Startpoint: A[0] (input port clocked by Clock)
+  Endpoint: reg1_reg[0]
+            (rising edge-triggered flip-flop clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  A[0] (in)                                0.00       0.50 f
+  reg1_reg[0]/D (DFF_X1)                   0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  reg1_reg[0]/CK (DFF_X1)                  0.00      49.70 r
+  library setup time                      -0.15      49.55
+  data required time                                 49.55
+  -----------------------------------------------------------
+  data required time                                 49.55
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                        49.04
+
+
+  Startpoint: B[3] (input port clocked by Clock)
+  Endpoint: reg2_reg[3]
+            (rising edge-triggered flip-flop clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  B[3] (in)                                0.00       0.50 f
+  reg2_reg[3]/D (DFF_X1)                   0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  reg2_reg[3]/CK (DFF_X1)                  0.00      49.70 r
+  library setup time                      -0.15      49.55
+  data required time                                 49.55
+  -----------------------------------------------------------
+  data required time                                 49.55
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                        49.04
+
+
+  Startpoint: B[2] (input port clocked by Clock)
+  Endpoint: reg2_reg[2]
+            (rising edge-triggered flip-flop clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  B[2] (in)                                0.00       0.50 f
+  reg2_reg[2]/D (DFF_X1)                   0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  reg2_reg[2]/CK (DFF_X1)                  0.00      49.70 r
+  library setup time                      -0.15      49.55
+  data required time                                 49.55
+  -----------------------------------------------------------
+  data required time                                 49.55
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                        49.04
+
+
+  Startpoint: B[1] (input port clocked by Clock)
+  Endpoint: reg2_reg[1]
+            (rising edge-triggered flip-flop clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  B[1] (in)                                0.00       0.50 f
+  reg2_reg[1]/D (DFF_X1)                   0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  reg2_reg[1]/CK (DFF_X1)                  0.00      49.70 r
+  library setup time                      -0.15      49.55
+  data required time                                 49.55
+  -----------------------------------------------------------
+  data required time                                 49.55
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                        49.04
+
+
+  Startpoint: B[0] (input port clocked by Clock)
+  Endpoint: reg2_reg[0]
+            (rising edge-triggered flip-flop clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  B[0] (in)                                0.00       0.50 f
+  reg2_reg[0]/D (DFF_X1)                   0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  reg2_reg[0]/CK (DFF_X1)                  0.00      49.70 r
+  library setup time                      -0.15      49.55
+  data required time                                 49.55
+  -----------------------------------------------------------
+  data required time                                 49.55
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                        49.04
+
+
+  Startpoint: C_in (input port clocked by Clock)
+  Endpoint: c_in_reg (rising edge-triggered flip-flop clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  C_in (in)                                0.00       0.50 f
+  c_in_reg/D (DFF_X1)                      0.01       0.51 f
+  data arrival time                                   0.51
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  c_in_reg/CK (DFF_X1)                     0.00      49.70 r
+  library setup time                      -0.15      49.55
+  data required time                                 49.55
+  -----------------------------------------------------------
+  data required time                                 49.55
+  data arrival time                                  -0.51
+  -----------------------------------------------------------
+  slack (MET)                                        49.04
+
+
+  Startpoint: C_out_reg (rising edge-triggered flip-flop clocked by Clock)
+  Endpoint: C_out (output port clocked by Clock)
+  Path Group: Clock
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock Clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  C_out_reg/CK (DFF_X1)                    0.00       0.00 r
+  C_out_reg/Q (DFF_X1)                     0.05       0.05 f
+  C_out (out)                              0.00       0.05 f
+  data arrival time                                   0.05
+
+  clock Clock (rise edge)                 50.00      50.00
+  clock network delay (ideal)              0.00      50.00
+  clock uncertainty                       -0.30      49.70
+  output external delay                   -0.50      49.20
+  data required time                                 49.20
+  -----------------------------------------------------------
+  data required time                                 49.20
+  data arrival time                                  -0.05
+  -----------------------------------------------------------
+  slack (MET)                                        49.15
+
+
+1
